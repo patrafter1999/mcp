@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "empty_mcp_server"
+version = "0.1.0"
+description = "A minimal, no‑tools MCP server skeleton"
+requires-python = ">=3.10"
+
+[project.dependencies]
+mcp = { version = "*", extras = ["cli"] }
+
+[tool.hatch.build.targets.wheel]
+packages = ["empty_mcp_server"]
